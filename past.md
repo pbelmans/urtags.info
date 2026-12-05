@@ -11,3 +11,4 @@ The list of past events is:
 * [Thursday **June 5** 2025 at the **University of Strasbourg**](/2025-june)
 * [Monday-Tuesday **October 6-7** 2025 at the **University of Lorraine**](/2025-october)
 * [Thursday **June 11** 2026 at the **University of Strasbourg**](/2026-june)
+* [Thursda-Friday **October 8-9** 2026 at the **Saarland University**](/2026-october)
