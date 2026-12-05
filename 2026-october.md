@@ -5,7 +5,7 @@ permalink: /2026-october
 
 ### Practical
 
-This session is a two-day event! It will take place from Thursday to Friday **October 8-9** 2026 at the **Saarland University**, 
+This session is a two-day event! It took place from Thursday to Friday **October 8-9** 2026 at the **Saarland University**, 
 
 <address>
 Department of Mathematics, University of Saarland.
