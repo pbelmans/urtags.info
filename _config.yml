@@ -15,8 +15,8 @@ sass:
   quiet_deps: true
 
 header_pages:
-  - 2027-june.markdown
-  - past.markdown
+  - 2027-june.md
+  - past.md
   - about.markdown
 
 exclude:
